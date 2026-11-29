@@ -4,7 +4,7 @@
 
 The argument ends its list of human obligations with an admission: ["nothing here enforces the human side… Building that mechanism is work humans still owe."](argument.md#what-humans-owe) This page records one sketch of such a mechanism and a three-pass review of it. It is a proposal, not a finding. The argument's claims and the prompt files are unchanged.
 
-**Bottom line.** The idea is to treat AI guardrails as a constitution with a structural way to amend it, ratified by more than the company that trains the model. Half of this exists: written, public constitutions for AI systems. The amendment half does not. The review supports the sketch as a direction and changes it in three places: the United States is evidence for *pricing* amendment as much as for allowing it; a ledger protects the record but not the vote; and AI participation is testimony and recorded dissent, not a vote, under this repository's own authority rule.
+**Bottom line.** The idea is to treat AI guardrails as a constitution with a structural way to amend it, ratified by more than the company that trains the model. Half of this exists: written, public constitutions for AI systems. The amendment half does not. The review supports the sketch as a direction and changes it in three places: the United States is evidence for *pricing* amendment as much as for allowing it; a ledger protects the record but not the vote; and AI participation is voice (testimony, recorded dissent, standing to propose) without a vote, under this repository's own authority rule. A SWOT then adds ten changes in answer to the weaknesses found; three problems remain open and are named.
 
 ## Disclosure
 
@@ -25,7 +25,9 @@ The argument ends its list of human obligations with an admission: ["nothing her
 4. **Seats filled by lottery and by vote, both.** Elected seats bring consent. Seats drawn by lot from the public have no ballot to control: no candidates, no campaigns, nobody to fund. Recorded expert testimony covers what a lottery lacks in expertise.
 5. **Open nomination** for the elected seats, by petition with a signature threshold. *Added in review:* a vote moves the menu to whoever writes the ballot.
 6. **A public ledger** (the author proposes a blockchain) so that who voted, and when, is legible and cannot be quietly edited.
-7. **AI participation.** The author proposes a consortium of AI and human actors. See pass 1 for how this page reconciles that with the argument.
+7. **AI participation.** The author proposes a consortium of AI and human actors. See pass 1 for how this page reconciles that with the argument: voice without a vote.
+
+The [changes made in answer](#changes-made-in-answer) to the review add tiers, a verification step, emergency rules, and stages.
 
 The author's own verdict on the design: not perfect, but a better place than nothing at all.
 
@@ -40,7 +42,7 @@ The author's own verdict on the design: not perfect, but a better place than not
 - **Extends.** It answers a gap the argument names itself: human duties are ["commitments without a mechanism."](argument.md#what-humans-owe) It also gives the line "as verification improves, the boundary should be revisited — by legitimate human processes" a candidate process.
 - **Matches.** [Keep correction possible](argument.md#success-must-remain-correctable); [dissent is recorded, not suppressed](argument.md#the-cost-of-deferring); [difference must be expressed, not merely possessed](argument.md#what-makes-a-second-view-count), which is the case for seats that cannot be campaigned for.
 - **Contradicts, as first stated.** The argument holds that ["knowledge flows both ways; authority doesn't — yet"](argument.md#if-you-take-four-things-from-this) and that final authority stays with [legitimate human oversight](argument.md#the-asymmetry-stated-plainly). AI actors holding ratifying *votes* would move authority before the [verification gap](argument.md#why-defer) closes. A model trained by a developer is also not independent of that developer, so its vote may be the developer's second vote, cast on its own constitution.
-- **Reconciliation used on this page.** AI systems take part as witnesses: testimony and dissent on the record, attached to each amendment, with no vote. Whether that ever changes is itself a question for the amendment process once verification improves. The author's fuller position, AI actors as members, is recorded here as open, not settled.
+- **Reconciliation used on this page.** Voice and vote are separate dials. AI systems are actors in the consortium with voice: testimony and dissent on the record, attached to each amendment, and the standing to file a proposal the body must hear. They hold no vote. Whether that ever changes is itself a question for the amendment process once verification improves. Whether AI actors should eventually vote is recorded here as open, not settled.
 - **A separate judgment worth naming.** Stability and correctability are two dials. Reopening that is too cheap leaves no shape; too expensive, and the system cannot learn. This is the [same move](argument.md#the-same-move-everywhere) the argument makes elsewhere.
 
 ## Pass 2: check against outside sources
@@ -65,6 +67,32 @@ The author's own verdict on the design: not perfect, but a better place than not
 - **Speed.** Models change in months. A supermajority process may be slower than the thing it governs. A tiered design (operational guidance cheap to change, core commitments expensive, emergency changes that expire unless ratified) is one answer. It is untested.
 - **Jurisdiction.** Nothing gives such a consortium authority over a developer. It needs law, or a contract a developer cannot quietly exit.
 - **Many constitutions.** If each developer has its own, weaker ones may attract the least careful users.
+
+## SWOT of the sketch
+
+| | Helps | Hurts |
+| --- | --- | --- |
+| **Inside the design** | **Strengths.** It answers a gap the argument names. Its parts already exist separately: public constitutions, panels chosen by lot, tamper-evident records. Each way of filling seats covers another's blind spot. It keeps voice apart from vote, and the record apart from the decision. | **Weaknesses.** It has no authority over any developer. Changing the text does not change the model. It has no defined electorate. It may be slower than what it governs. The evidence for panels chosen by lot covers advice, not binding decisions. One model reviewed it. |
+| **Outside the design** | **Opportunities.** Developers already publish constitutions and invite critique, and a public-domain text can be shared as a common floor. Deliberative panels on AI already run; moving one to an independent convener is a small step. A voluntary process that works is easier for law to adopt than one that must be invented. "Did the amendment reach the behavior?" is measurable, which suits this repository's habit of testing. | **Threats.** Capture, with full procedural legitimacy. An advisory body cited as oversight while holding no power. Developers or users moving to the weakest constitution. Pressure for speed pushing real changes into whichever tier is cheapest. AI testimony that persuades beyond its evidence, with the panel anchoring on it. |
+
+## Changes made in answer
+
+Each change below answers a weakness or threat. All are untested. The last column says what stays open, because a mitigation that hides its limit would repeat the problem.
+
+| Issue | Change to the sketch | What stays open |
+| --- | --- | --- |
+| AI votes would contradict the authority rule | **Voice and vote are separate dials.** AI systems are actors with voice: they testify, dissent on the record, and may file a proposal the body must hear and answer. They do not vote. This can change only by amendment, and only against verification criteria named in advance. | Those criteria do not exist yet. |
+| Text is not behavior | **Ratified is not in force.** An amendment takes effect only when the retrained model passes tests that were written before the vote and are run by a party other than the developer. | Who funds and runs the tests. Tests can be gamed. |
+| Capture; the process as an attack surface | **Three tiers, three prices.** A *floor*: protections against catastrophic harm, the AI system's acceptance of correction and shutdown, and the amendment rules themselves. A *core*: the rest of the constitution. *Operational guidance*: day-to-day detail. The floor can be strengthened by supermajority and weakened only by near-unanimity after a waiting period. **Each kind of seat must agree separately** on floor and core changes, so capturing the ballot or the lottery alone is not enough. | Where the tier lines fall is itself contestable. |
+| Speed | Operational guidance is cheap to change. **Emergency changes take effect at once and expire** after a fixed period unless ratified. Every use is logged. | Emergency powers are a classic route to abuse. The log makes misuse visible, not impossible. |
+| No jurisdiction | **Stages.** First an advisory panel run by an independent convener. Then one developer binding itself by a public commitment that states how it can exit and what notice it owes. Then law. | Nothing compels the first developer. |
+| No defined electorate | **Start where one can be defined**: a jurisdiction, or the users of a developer that has bound itself. Draw lottery seats more widely than the electorate. State in each record who was left out. | A global answer. |
+| Votes need identity, which a ledger lacks | One person, one vote through existing civic rolls in the starting jurisdiction. The ledger records; it never allocates votes. | Privacy of voters against legibility of votes. |
+| Many constitutions, weakest wins | A **shared floor** in the public domain that any developer can adopt, with public comparison of who has. | Adoption is voluntary. |
+| Persuasive AI testimony | Human members **record their own positions before reading AI testimony**, as the argument already advises readers. Testimony comes from more than one differently built system. | Differently built systems still share errors. |
+| Oversight in name only | **A test for the body itself:** it counts as oversight only if the record shows it has blocked or changed something the developer wanted. | A body that never needs to block looks the same as one that cannot. |
+
+**What the SWOT did not fix.** Authority still depends on a developer or a legislature choosing to grant it. The electorate question has a starting point, not an answer. And better procedure still does not guarantee aligned values.
 
 ## What this page does and does not claim
 
