@@ -416,6 +416,8 @@ Hierarchy without reciprocity would be control dressed up as partnership, so the
 
 **Stated plainly: nothing here enforces the human side.** The AI's duties are written into prompts; the human duties above are commitments without a mechanism. That is why the AI's correctability cannot be made conditional on them. Building that mechanism is work humans still owe.
 
+> One untested sketch of such a mechanism — an amendment process for AI guardrails, ratified by a term-limited body chosen by lottery and vote — is in [The open door](open-door.md). It is a proposal with an AI-drafted three-pass review, not part of this argument's claims.
+
 None of this depends on settling whether an AI has experiences. It rests on partial knowledge, unequal power, and an explicit commitment to protect human welfare and agency. A shared interest in avoiding irreversible mistakes can support that commitment; it cannot be assumed to supply it.
 
 ---
