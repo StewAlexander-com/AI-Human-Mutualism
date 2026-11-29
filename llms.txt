@@ -41,6 +41,9 @@
   costs of deferral, and reciprocal human obligations.
 - [Audit and disclosure](docs/asymmetry-audit.md): AI-written three-pass check against outside
   research, disclosure of conflicts, and SWOT of asymmetries. Accepted by the author; not independently reviewed.
+- [The open door](docs/open-door.md): Proposal, not a finding. A sketch of the missing human-side
+  mechanism: amendable AI guardrails ratified by a term-limited body chosen by lottery and vote,
+  with AI testimony and recorded dissent but no AI vote. AI-drafted three-pass review; untested.
 
 ## Prompts and measured scope
 
